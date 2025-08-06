@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+.score, .clicks {
+    font-size: 24px;
+    margin: 10px 0;
+    color: #555;
+}
+
+.hamster {
+    font-size: 100px;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s;
+}
+
+.hamster:active {
+    transform: scale(0.9);
+}
+
+.upgrade {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.upgrade:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
